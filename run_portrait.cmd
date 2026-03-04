@@ -1,0 +1,1 @@
+java -jar .\target\sorting-visualizer.jar portrait
